@@ -1,2 +1,27 @@
-# skill-csv-to-json-transformer-that-handles-edg-57e8g0579
-Generate a structured implementation brief for: A CSV-to-JSON transformer that handles edge cases gracefully. It should support
+# csv-to-json-transformer-that-handles-edg-57e8g0579
+
+Quickstart:
+
+```bash
+./scripts/run.sh --mode brief
+```
+
+Expected output starts with:
+
+```text
+## Idea Summary
+```
+
+Failure example:
+
+```bash
+./scripts/run.sh --mode invalid
+```
+
+Expected error:
+
+```text
+Invalid mode: invalid
+```
+
+See `tests/cases.md` and `examples/quickstart.md`.
